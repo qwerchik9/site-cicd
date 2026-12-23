@@ -11,6 +11,17 @@
     <h1>Температурные шкалы</h1>
     <p class="sub">Цельсий, Фаренгейт и Кельвин — формулы перевода. Сайт обновлён автоматически</p>
 
+    <form id="form">
+      <input id="value" type="text" placeholder="Значение, например 36.6" required>
+      <select id="scale">
+        <option value="C">°C</option>
+        <option value="F">°F</option>
+        <option value="K">K</option>
+      </select>
+      <button type="submit">Перевести</button>
+    </form>
+    <p id="result" class="result"></p>
+
     <table>
       <thead>
         <tr><th>Перевод</th><th>Формула</th></tr>
@@ -28,5 +39,6 @@
     </div>
   </div>
   <footer>Публикация: GitHub Actions → GitHub Pages</footer>
+  <script src="converter.js"></script>
 </body>
 </html>
